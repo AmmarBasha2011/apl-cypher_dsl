@@ -1,0 +1,20 @@
+{
+  "name": "cypher_dsl",
+  "package": "cypher-dsl",
+  "version": "1.0.0",
+  "title": "مكتبة cypher_dsl — مكتبة cypher_dsl للغة APL للغة APL",
+  "description": "مكتبة cypher_dsl للغة APL. كلمات عربية للغة APL تلف حزمة cypher_dsl.",
+  "entry": "cypher_dsl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cypher-dsl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cypher_dsl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cypher_dsl"
+}
